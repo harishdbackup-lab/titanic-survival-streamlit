@@ -22,3 +22,11 @@ On Streamlit Community Cloud, select this repository, branch `main`, and entrypo
 This is an educational historical model trained on 891 passengers. A single test split is noisy, and relatives or ticket groups may appear in both splits. Leaf probabilities may be poorly calibrated. The interface accepts hypothetical values only and does not collect names or contact details. Load only trusted joblib files.
 
 Data source: https://github.com/mwaskom/seaborn-data/blob/master/titanic.csv
+
+## Live app
+
+https://titanic-survival-app-2tpcg7qptq6c2yvbufyugm.streamlit.app/
+
+## Prediction screenshot
+
+![Titanic prediction in Streamlit](prediction.jpg)
